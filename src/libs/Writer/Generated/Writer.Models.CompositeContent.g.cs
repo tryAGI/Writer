@@ -5,7 +5,7 @@
 namespace Writer
 {
     /// <summary>
-    /// A union type that can contain either text or image content fragments. This enables chat messages to include mixed content types, allowing users to send both text and images in a single message. Note: Image fragments are only supported with the Palmyra X5 model.
+    /// A union type that can contain either text or image content fragments. This enables chat messages to include mixed content types, allowing users to send both text and images in a single message. Note: Image fragments are supported with the Palmyra X5 and Palmyra X6 models.
     /// </summary>
     public readonly partial struct CompositeContent : global::System.IEquatable<CompositeContent>
     {
@@ -47,7 +47,7 @@ namespace Writer
             : throw new global::System.InvalidOperationException($"Expected union variant 'Text' but the value was {ToString()}.");
 
         /// <summary>
-        /// Represents an image content fragment within a chat message. Note: This content type is only supported with the Palmyra X5 model.
+        /// Represents an image content fragment within a chat message. Note: This content type is supported with the Palmyra X5 and Palmyra X6 models.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Writer.ImageFragment? Image { get; init; }

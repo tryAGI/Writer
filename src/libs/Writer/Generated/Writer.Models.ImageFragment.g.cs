@@ -4,7 +4,7 @@
 namespace Writer
 {
     /// <summary>
-    /// Represents an image content fragment within a chat message. Note: This content type is only supported with the Palmyra X5 model.
+    /// Represents an image content fragment within a chat message. Note: This content type is supported with the Palmyra X5 and Palmyra X6 models.
     /// </summary>
     public sealed partial class ImageFragment
     {
